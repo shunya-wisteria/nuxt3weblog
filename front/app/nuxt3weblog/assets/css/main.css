@@ -166,3 +166,8 @@ h3{
 .iframely-embed{
   margin:20px 0px;
 }
+
+figure{
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+}
