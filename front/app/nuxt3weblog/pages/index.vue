@@ -15,8 +15,8 @@
 
 
     <v-layout column justify="center" align="center">
-      <v-container>
-        <v-row align="center" justigy="center">
+      <v-container class="welcomeArea">
+        <v-row align="center" justigy="center" density="compact">
           <v-col cols=12>
             <p class="text-uppercase secCaption">Quick Menu</p>
           </v-col>
@@ -180,7 +180,7 @@
 
         </v-row>
 
-        <v-row align="center" justigy="center">
+        <v-row align="center" justigy="center" density="compact">
           <v-col cols=12>
             <p class="text-uppercase secCaption">Pickup</p>
           </v-col>
@@ -193,7 +193,7 @@
                   :class="{ 'on-hover': isHovering }"
                   v-bind="props"
                 >
-                  <v-container>
+                  <v-container class="pickupArea">
                     <v-row
                       align="center"
                       justify="start"
@@ -221,7 +221,7 @@
                       >
                         <v-img 
                           :src="pageInfo.pickupEntry?.eyecatch?.url" 
-                          style="border:1px solid #EEEEEE; max-height:350px;"
+                          style="border:1px solid #EEEEEE; max-height:350px; margin:5px;"
                           cover
                         />
                       </v-col>
@@ -299,14 +299,24 @@ useHead({
   border-radius: 3px;
 }
 
+.welcomeArea{
+  width:100%;
+  max-width: 1200px;
+}
+
+.pickupArea{
+  width:100%;
+  max-width: 1200px;
+}
+
 .secCaption {
   color: rgb(var(--v-theme-post_title));
   font-size: 24px;
   font-weight: 400;
   display: flex;
   align-items: center;
-  margin-bottom: 10px;
-  margin-top: 15px
+  margin-bottom: 20px;
+  margin-top: 25px
 }
 
 .secCaption:after,
