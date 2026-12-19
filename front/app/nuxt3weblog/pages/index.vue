@@ -15,8 +15,8 @@
 
 
     <v-layout column justify="center" align="center">
-      <v-container>
-        <v-row align="center" justigy="center">
+      <v-container class="welcomeArea">
+        <v-row align="center" justigy="center" density="compact">
           <v-col cols=12>
             <p class="text-uppercase secCaption">Quick Menu</p>
           </v-col>
@@ -297,6 +297,11 @@ useHead({
   background-color: #8888;
   padding: 2px 15px;
   border-radius: 3px;
+}
+
+.welcomeArea{
+  width:100%;
+  max-width: 1200px;
 }
 
 .secCaption {
