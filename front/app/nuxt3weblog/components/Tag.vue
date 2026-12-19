@@ -12,16 +12,15 @@
              align="center"
           >
           <v-chip
-            v-for="(t,index) in tag"
+            v-for="(t, index) in tag"
             :key="index"
-            v-bind:to="'/tags/' + t.id + '/'"
+            :to="'/tags/' + t.id + '/'"
             label
+            prepend-icon="mdi-tag-outline"
           >
-            <v-avatar left>
-              <v-icon light>mdi-tag-outline</v-icon>
-            </v-avatar>
-            {{t.name}}
+            {{ t.name }}
           </v-chip>
+
           </v-col>
         </v-row>
       </v-container>
