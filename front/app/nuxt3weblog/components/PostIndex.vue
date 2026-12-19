@@ -8,7 +8,8 @@
             open-delay="80"
           >
             <v-card
-              :elevation="isHovering ? 12 : 2"
+              elevation="1"
+              hover-elevation="5"
               :class="{ 'on-hover': isHovering }"
               class="mx-auto"
               height="430"
