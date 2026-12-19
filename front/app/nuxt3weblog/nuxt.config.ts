@@ -1,6 +1,8 @@
 import { useGetPostRoutesServ, useGetPostListRoutesServ, useGetTagsRouteServ, useGetCategoriesRouteServ } from "./composables/useMicrocmsImpServ";
 import { useGenerateRSS } from "./composables/useGenerateRSS";
 
+declare const process: { env: Record<string, string | undefined> };
+
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   css: ['~/assets/css/main.css'],
@@ -44,17 +46,17 @@ export default defineNuxtConfig({
       meta: [
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-        { hid: 'description', name: 'description', content: process.env.META_DESCRIPTION },
-        { hid: 'theme-color', name: 'theme-color', content: '#E8E8EF'},
+        { key: 'description', name: 'description', content: process.env.META_DESCRIPTION },
+        { key: 'theme-color', name: 'theme-color', content: '#E8E8EF'},
   
-        { hid: 'og:site_name', property: 'og:site_name', content: process.env.SITE_TITLE },
-        { hid: 'og:type', property: 'og:type', content: 'website' },
-        { hid: 'og:url', property: 'og:url', content: process.env.META_OG_URL },
-        { hid: 'og:title', property: 'og:title', content: process.env.SITE_TITLE },
-        { hid: 'og:description', property: 'og:description', content: process.env.META_DESCRIPTION },
-        { hid: 'og:image', property: 'og:image', content: process.env.META_OG_IMG },
-        { hid: 'twitter:card', property: 'twitter:card', content: 'summary' },
-        { hid: 'twitter:site', property: 'twitter:site', content: process.env.META_TWITTER_ID }
+        { key: 'og:site_name', property: 'og:site_name', content: process.env.SITE_TITLE },
+        { key: 'og:type', property: 'og:type', content: 'website' },
+        { key: 'og:url', property: 'og:url', content: process.env.META_OG_URL },
+        { key: 'og:title', property: 'og:title', content: process.env.SITE_TITLE },
+        { key: 'og:description', property: 'og:description', content: process.env.META_DESCRIPTION },
+        { key: 'og:image', property: 'og:image', content: process.env.META_OG_IMG },
+        { key: 'twitter:card', property: 'twitter:card', content: 'summary' },
+        { key: 'twitter:site', property: 'twitter:site', content: process.env.META_TWITTER_ID }
       ],
       link: [
         { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
