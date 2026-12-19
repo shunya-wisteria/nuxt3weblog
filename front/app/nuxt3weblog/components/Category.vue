@@ -14,12 +14,10 @@
           <v-chip
             v-for="(cat,index) in category"
             :key="index"
-            v-bind:to="'/categories/' + cat.id + '/'"
+            :to="'/categories/' + cat.id + '/'"
             label
+            prepend-icon="mdi-folder-outline"
           >
-            <v-avatar left>
-              <v-icon light>mdi-folder-outline</v-icon>
-            </v-avatar>
             {{cat.cat_name}}
           </v-chip>
           </v-col>

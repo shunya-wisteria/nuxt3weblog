@@ -9,10 +9,7 @@
           <span style="font-size:80%;" class="textarea"><v-icon style="font-size: 110%; padding-bottom: 2px; margin-left: 5px; margin-right: 1px;">mdi-update</v-icon>{{ dateFormat(post?.updatedAt as string) }}</span>
         </v-col>
         <v-col xxl="8" xl="8" lg="8" md="8" sm="8" xs="12" cols="12" align="right" justify="center">
-          <v-chip v-for="(t, index) in (post.tags as any)" :key="index" :to="'/tags/' + t.id + '/'">
-            <v-avatar left>
-              <v-icon light style="padding-top:3px;">mdi-tag-outline</v-icon>
-            </v-avatar>
+          <v-chip v-for="(t, index) in (post.tags as any)" :key="index" :to="'/tags/' + t.id + '/'" prepend-icon="mdi-tag-outline">
             {{ t ? t.name : "" }}
           </v-chip>
         </v-col>
@@ -42,8 +39,7 @@
 
     <v-breadcrumbs :items="(breadcrumbs)" style="padding:30px 5px 30px 5px;"></v-breadcrumbs>
 
-    <v-chip label v-bind:to="'/categories/' + (post.category == null ? '' : post.category.id) + '/'">
-      <v-avatar left><v-icon light>mdi-folder-outline</v-icon></v-avatar>
+    <v-chip label v-bind:to="'/categories/' + (post.category == null ? '' : post.category.id) + '/'" prepend-icon="mdi-folder-outline">
       {{ post.category == null ? "" : post.category.cat_name }}
     </v-chip>
 

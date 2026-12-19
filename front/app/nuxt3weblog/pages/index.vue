@@ -24,7 +24,12 @@
             <a :href="pageInfo.topLink1?.url" target="_blank" v-if="pageInfo.topLink1?.external">
             <nuxt-link :to="pageInfo.topLink1?.url" v-if="!pageInfo.topLink1?.external"></nuxt-link>
               <v-hover v-slot="{ isHovering, props }" open-delay="80">
-                <v-card :elevation="isHovering ? 12 : 2" :class="{ 'on-hover': isHovering }" v-bind="props">
+                <v-card 
+                  elevation="1"
+                  hover-elevation="5"
+                  :class="{ 'on-hover': isHovering }"
+                  v-bind="props"
+                >
                   <div class="toplink-wrapper">
                     <img
                       :src="pageInfo.topLink1?.photo?.url"
@@ -43,7 +48,12 @@
             </a>
             <nuxt-link :to="pageInfo.topLink1?.url" v-if="!pageInfo.topLink1?.external">
               <v-hover v-slot="{ isHovering, props }" open-delay="80">
-                <v-card :elevation="isHovering ? 12 : 2" :class="{ 'on-hover': isHovering }" v-bind="props">
+                <v-card 
+                  elevation="1"
+                  hover-elevation="5"
+                  :class="{ 'on-hover': isHovering }"
+                  v-bind="props"
+                >
                   <div class="toplink-wrapper">
                     <img
                       :src="pageInfo.topLink1?.photo?.url"
@@ -67,7 +77,12 @@
           <v-col cols="4" class="topLinkColCenter">
             <a :href="pageInfo.topLink2?.url"  target="_blank" v-if="pageInfo.topLink2?.external">
               <v-hover v-slot="{ isHovering, props }" open-delay="80">
-                <v-card :elevation="isHovering ? 12 : 2" :class="{ 'on-hover': isHovering }" v-bind="props">
+                <v-card 
+                  elevation="1"
+                  hover-elevation="5"
+                  :class="{ 'on-hover': isHovering }"
+                  v-bind="props"
+                >
                   <div class="toplink-wrapper">
                     <img
                       :src="pageInfo.topLink2?.photo?.url"
@@ -87,7 +102,12 @@
             </a>
             <nuxt-link :to="pageInfo.topLink2?.url" v-if="!pageInfo.topLink2?.external">
               <v-hover v-slot="{ isHovering, props }" open-delay="80">
-                <v-card :elevation="isHovering ? 12 : 2" :class="{ 'on-hover': isHovering }" v-bind="props">
+                <v-card 
+                  elevation="1"
+                  hover-elevation="5"
+                  :class="{ 'on-hover': isHovering }"
+                  v-bind="props"
+                >
                   <div class="toplink-wrapper">
                     <img
                       :src="pageInfo.topLink2?.photo?.url"
@@ -110,7 +130,12 @@
           <v-col cols="4" class="topLinkColRight">
             <a :href="pageInfo.topLink3?.url" target="_blank" v-if="pageInfo.topLink3?.external">
               <v-hover v-slot="{ isHovering, props }" open-delay="80">
-                <v-card :elevation="isHovering ? 12 : 2" :class="{ 'on-hover': isHovering }" v-bind="props">
+                <v-card 
+                  elevation="1"
+                  hover-elevation="5"
+                  :class="{ 'on-hover': isHovering }"
+                  v-bind="props"
+                >
                   <div class="toplink-wrapper">
                     <img
                       :src="pageInfo.topLink3?.photo?.url"
@@ -129,7 +154,12 @@
             </a>
             <nuxt-link :to="pageInfo.topLink3?.url" v-if="!pageInfo.topLink3?.external">
               <v-hover v-slot="{ isHovering, props }" open-delay="80">
-                <v-card :elevation="isHovering ? 12 : 2" :class="{ 'on-hover': isHovering }" v-bind="props">
+                <v-card 
+                  elevation="1"
+                  hover-elevation="5"
+                  :class="{ 'on-hover': isHovering }"
+                  v-bind="props"
+                >
                   <div class="toplink-wrapper">
                     <img
                       :src="pageInfo.topLink3?.photo?.url"
@@ -157,7 +187,12 @@
           <v-col cols="12">
             <nuxt-link :to="'/posts/' + pageInfo.pickupEntry?.id + '/'">
               <v-hover v-slot="{ isHovering, props }" open-delay="80">
-                <v-card :elevation="isHovering ? 12 : 2" :class="{ 'on-hover': isHovering }" v-bind="props">
+                <v-card 
+                  elevation="1"
+                  hover-elevation="5"
+                  :class="{ 'on-hover': isHovering }"
+                  v-bind="props"
+                >
                   <v-container>
                     <v-row
                       align="center"
