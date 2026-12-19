@@ -44,12 +44,9 @@
       :absolute="true"
       height="120px"
     >
-      <v-col
-        class="text-center"
-        cols="12"
-      >
+      <div class="footer-content">
         &copy; {{ new Date().getFullYear() }} {{ pageInfo.author }}
-      </v-col>
+      </div>
     </v-footer>
 
   </v-app>
@@ -255,5 +252,11 @@ const menuItem = ref(
   font-weight: 600;
   color: rgb(var(--v-theme-footer_text));
   background-color: rgb(var(--v-theme-footer_bg));
+}
+
+.footer-content {
+  width: 100%;
+  text-align: center;
+  margin: 0 auto;
 }
 </style>
