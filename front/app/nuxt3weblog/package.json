@@ -11,19 +11,19 @@
   },
   "devDependencies": {
     "@nuxtjs/google-fonts": "^3.2.0",
-    "@nuxtjs/color-mode": "^3.0.0",
-    "@nuxtjs/sitemap": "^7.2.2",
-    "@types/prismjs": "^1.26.5",
-    "nuxt": "^3.15.2",
-    "nuxt-gtag": "^3.0.2",
-    "vue": "^3.5.13",
-    "vue-router": "^4.5.0",
-    "vuetify-nuxt-module": "^0.18.3"
+    "@nuxtjs/color-mode": "^4.2.0",
+    "@nuxtjs/sitemap": "^9.4.1",
+    "@types/prismjs": "^1.26.6",
+    "nuxt": "^4.7.1",
+    "nuxt-gtag": "^5.1.0",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.6",
+    "vuetify-nuxt-module": "^0.19.5"
   },
   "dependencies": {
-    "cheerio": "^1.0.0",
-    "dayjs": "^1.11.13",
-    "nuxt-microcms-module": "^3.0.2",
+    "cheerio": "^1.2.0",
+    "dayjs": "^1.11.23",
+    "nuxt-microcms-module": "^3.1.1",
     "prismjs": "^1.30.0",
     "vue3-smooth-scroll": "^0.8.1"
   }
