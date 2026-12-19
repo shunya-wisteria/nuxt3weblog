@@ -2,7 +2,7 @@
   <section class="postframe post">
     <h1 class="textarea">{{ post?.title }}</h1>
 
-    <v-container>
+    <v-container class="titleArea">
       <v-row align="center" justify="center">
         <v-col xxl="4" xl="4" lg="4" md="4" sm="4" xs="12" cols="12" align="left" justigy="center" style="padding: 0px;">
           <span style="font-size:80%;" class="textarea"><v-icon style="font-size: 100%; padding-bottom: 1.5px; margin-right: 1px;">mdi-clock-time-four-outline</v-icon>{{ dateFormat(post?.publishedAt as string) }}</span>
@@ -148,6 +148,13 @@ watch(() => post.body, () => {
 </script>
 
 <style scoped>
+.titleArea{
+  width:100%;
+  max-width: 1200px;
+  /* margin-left: 0px; */
+  padding: 16px 0px;
+}
+
 .tocs {
   border-radius: 2px;
   filter: drop-shadow(2px 2px 4px rgb(var(--v-theme-filter)));
