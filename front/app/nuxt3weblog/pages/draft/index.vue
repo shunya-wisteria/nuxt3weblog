@@ -6,7 +6,6 @@
 
 <script setup>
 const { query } = useRoute();
-const config = useRuntimeConfig();
 
 const postId = query.id;
 const draftKey = query.draftKey;
@@ -15,6 +14,8 @@ const { data } = await useMicroCMSGetListDetail({
   endpoint: "posts",
   contentId: postId,
   queries: {draftKey:draftKey}
+}, {
+  server: false
 });
 
 </script>
