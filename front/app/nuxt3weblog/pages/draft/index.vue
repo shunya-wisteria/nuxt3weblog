@@ -5,17 +5,27 @@
 </template>
 
 <script setup>
-const { query } = useRoute();
+const route = useRoute();
 
-const postId = query.id;
-const draftKey = query.draftKey;
+const data = ref(null);
 
-const { data } = await useMicroCMSGetListDetail({
-  endpoint: "posts",
-  contentId: postId,
-  queries: {draftKey:draftKey}
-}, {
-  server: false
+onMounted(async () => {
+  const postId = route.query.id;
+  const draftKey = route.query.draftKey;
+
+  const result = await $fetch(
+     `https://${useRuntimeConfig().public.microCMS.serviceDomain}.microcms.io/api/v1/posts/${postId}`,
+    {
+      headers: {
+        'X-MICROCMS-API-KEY': useRuntimeConfig().public.microCMS.apiKey
+      },
+      query: {
+        draftKey
+      }
+    }
+  );
+
+  data.value = result;
 });
 
 </script>
