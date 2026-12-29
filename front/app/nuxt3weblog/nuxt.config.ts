@@ -88,16 +88,19 @@ export default defineNuxtConfig({
         name: 'Open Sans',
         provider: 'google',
         weights: [400, 700],
+        global: true,
       },
       {
         name: 'M PLUS Rounded 1c',
         provider: 'google',
         weights: [400, 700],
+        global: true,
       },
       {
         name: 'Roboto',
         provider: 'google',
         weights: [400, 700],
+        global: true,
       },
     ]
   },
