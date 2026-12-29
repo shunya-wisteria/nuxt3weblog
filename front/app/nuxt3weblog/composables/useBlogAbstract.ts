@@ -16,6 +16,10 @@ export async function useBlogAbstract(entryId: string, entryBody: string, useCac
       config.public.blogAbstractApiEndpoint,
       {
         method : "POST",
+        headers : {
+          "CF-Access-Client-Id": config.blogAbstractClientId as string,
+          "CF-Access-Client-Secret": config.blogAbstractClientSecret as string
+        },
         body : {
           entryId: entryId,
           entryBody: entryBody,

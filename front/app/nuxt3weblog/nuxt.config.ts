@@ -124,6 +124,9 @@ export default defineNuxtConfig({
   },
 
   runtimeConfig: {
+    blogAbstractClientId: process.env.BLOG_ABSTRACT_CLIENT_ID,        
+    blogAbstractClientSecret: process.env.BLOG_ABSTRACT_CLIENT_SECRET,
+
     public: {
       pageLimit: process.env.PAGE_LIMIT,
       metaOgUrl: process.env.META_OG_URL,
