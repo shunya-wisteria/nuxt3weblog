@@ -71,7 +71,7 @@ export default defineNuxtConfig({
   // @ts-ignore
   modules: [
     'vuetify-nuxt-module',
-    '@nuxtjs/google-fonts',
+    '@nuxt/fonts',
     'nuxt-microcms-module',
     '@nuxtjs/sitemap',
     'nuxt-gtag',
@@ -82,12 +82,24 @@ export default defineNuxtConfig({
     vuetifyOptions: 'vuetify.config.ts'
   },
 
-  googleFonts: {
-    families: {
-      'Open Sans': true,
-      'Rounded Mplus 1c': true,
-      'Roboto': true
-    }
+  fonts: {
+    families: [
+      {
+        name: 'Open Sans',
+        provider: 'google',
+        weights: [400, 700],
+      },
+      {
+        name: 'M PLUS Rounded 1c',
+        provider: 'google',
+        weights: [400, 700],
+      },
+      {
+        name: 'Roboto',
+        provider: 'google',
+        weights: [400, 700],
+      },
+    ]
   },
 
   // color-mode configuration (nuxt-color-mode)
