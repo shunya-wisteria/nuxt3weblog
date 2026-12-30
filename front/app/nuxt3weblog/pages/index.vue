@@ -22,7 +22,7 @@
           </v-col>
           <v-col cols="4" class="topLinkColLeft">
             <a :href="pageInfo.topLink1?.url" target="_blank" v-if="pageInfo.topLink1?.external">
-            <nuxt-link :to="pageInfo.topLink1?.url" v-if="!pageInfo.topLink1?.external"></nuxt-link>
+            <nuxt-link :to="pageInfo.topLink1?.url" v-if="!pageInfo.topLink1?.external" :prefetch="false"></nuxt-link>
               <v-hover v-slot="{ isHovering, props }" open-delay="80">
                 <v-card 
                   elevation="1"
@@ -46,7 +46,7 @@
                 </v-card>
               </v-hover>
             </a>
-            <nuxt-link :to="pageInfo.topLink1?.url" v-if="!pageInfo.topLink1?.external">
+            <nuxt-link :to="pageInfo.topLink1?.url" v-if="!pageInfo.topLink1?.external" :prefetch="false">
               <v-hover v-slot="{ isHovering, props }" open-delay="80">
                 <v-card 
                   elevation="1"
@@ -100,7 +100,7 @@
                 </v-card>
               </v-hover>
             </a>
-            <nuxt-link :to="pageInfo.topLink2?.url" v-if="!pageInfo.topLink2?.external">
+            <nuxt-link :to="pageInfo.topLink2?.url" v-if="!pageInfo.topLink2?.external" :prefetch="false">
               <v-hover v-slot="{ isHovering, props }" open-delay="80">
                 <v-card 
                   elevation="1"
@@ -152,7 +152,7 @@
                 </v-card>
               </v-hover>
             </a>
-            <nuxt-link :to="pageInfo.topLink3?.url" v-if="!pageInfo.topLink3?.external">
+            <nuxt-link :to="pageInfo.topLink3?.url" v-if="!pageInfo.topLink3?.external" :prefetch="false">
               <v-hover v-slot="{ isHovering, props }" open-delay="80">
                 <v-card 
                   elevation="1"
@@ -185,7 +185,7 @@
             <p class="text-uppercase secCaption">Pickup</p>
           </v-col>
           <v-col cols="12">
-            <nuxt-link :to="'/posts/' + pageInfo.pickupEntry?.id + '/'">
+            <nuxt-link :to="'/posts/' + pageInfo.pickupEntry?.id + '/'" :prefetch="false">
               <v-hover v-slot="{ isHovering, props }" open-delay="80">
                 <v-card 
                   elevation="1"
@@ -249,7 +249,7 @@
         <v-row align="center" justigy="center">
           <v-col cols=12 align="center" style="margin-top:20px;">
             <p>
-              <nuxt-link to="/postsList/2/" class="more" style="font-size:120%;">Read More Posts</nuxt-link>
+              <nuxt-link to="/postsList/2/" class="more" style="font-size:120%;" :prefetch="false">Read More Posts</nuxt-link>
             </p>
           </v-col>
         </v-row>

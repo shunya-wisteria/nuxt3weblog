@@ -11,7 +11,7 @@ import type { PageInfo } from "~~/types/pageinfo";
 
 const { params } = useRoute();
 
-const contentId = Array.isArray(params.id) ? params.id[0] : params.id;
+const contentId = (Array.isArray(params.id) ? params.id[0] : params.id) as string;
 
 // 本文取得
 const { data } = await useMicroCMSGetListDetail<Post>({
@@ -22,7 +22,7 @@ const { data } = await useMicroCMSGetListDetail<Post>({
 // 本文要約
 const blogAbstract = ref("");
 if(data.value != null){
-  blogAbstract.value = await useBlogAbstract(contentId, data.value.body, true, true);
+  blogAbstract.value = await useBlogAbstract(contentId, data.value.body as string, true, true);
 }
 else{
   blogAbstract.value = await useBlogAbstract(contentId, "", true, true);
@@ -43,7 +43,11 @@ const buildPostJsonLd = () => {
   const imageUrl = post.eyecatch?.url ?? '';
   const authorName = pageInfo?.author ?? pageTitle;
   const authorUrl = `${ogUrl}/about/`;
-  const keywords = post.tags?.map((tag:any) => tag.name).filter(Boolean) ?? [];
+  const keywords = Array.isArray(post.tags)
+    ? post.tags.map((tag:any) => tag.name).filter(Boolean)
+    : post.tags?.name
+      ? [post.tags.name]
+      : [];
 
   return {
     '@context': 'https://schema.org',
