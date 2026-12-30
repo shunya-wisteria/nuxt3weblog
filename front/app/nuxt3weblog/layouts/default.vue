@@ -23,7 +23,7 @@
       <v-app-bar-nav-icon @click="drawer = !drawer" v-if="mdAndDown"></v-app-bar-nav-icon>
       <v-app-bar-title>
         <span class="headline">
-          <nuxt-link to="/" style="color:inherit;border-bottom:none;">
+          <nuxt-link to="/" style="color:inherit;border-bottom:none;" :prefetch="false">
             {{ pageInfo.title }}
           </nuxt-link>
         </span>
