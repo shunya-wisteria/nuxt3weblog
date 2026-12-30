@@ -89,35 +89,16 @@ h3{
 }
 
 .post ul{
-  margin: 15px 30px;
+  margin: 10px 0px;
   list-style-type : circle;
 }
 .post ol{
-  margin: 15px 30px;
+  margin: 10px 0px;
   list-style-type: decimal;
 }
-
-/* .post pre{
-  background-color:rgb(var(--v-theme-code_bg));
-  border-radius: 2px;
-  border: solid 1px #d5d5d5;
-  filter: drop-shadow(2px 2px 4px rgb(var(--v-theme-filter)));
-  line-height: 130%;
-
-  width: 95%;
-  max-width: 1200px;
-  overflow: auto;
-
-  padding: 0.6rem 0.8rem;
-  margin:0 auto;
-  margin-top:15px;
-  margin-bottom: 15px;
+.post li{
+  margin: 5px 0px;
 }
-.post code{
-  font-family: Consolas, 'Courier New', Courier, Monaco, monospace;
-  font-size: 90%;
-  color:rgb(var(--v-theme-code_text));
-} */
 
 .post table{
   margin: 20px 0px;

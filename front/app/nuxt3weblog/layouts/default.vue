@@ -23,7 +23,7 @@
       <v-app-bar-nav-icon @click="drawer = !drawer" v-if="mdAndDown"></v-app-bar-nav-icon>
       <v-app-bar-title>
         <span class="headline">
-          <nuxt-link to="/" style="color:inherit;border-bottom:none;">
+          <nuxt-link to="/" style="color:inherit;border-bottom:none;" :prefetch="false">
             {{ pageInfo.title }}
           </nuxt-link>
         </span>
@@ -125,7 +125,7 @@ useState<About>('About', ()=>{
 const colorMode = useColorMode()
 
 // sync with Vuetify theme (client only)
-if (process.client) {
+if (import.meta.client) {
   try {
     const { useTheme } = await import('vuetify')
     const vuetifyTheme = useTheme()
@@ -154,8 +154,8 @@ const isDark = computed({
   },
   set(v:boolean){
     const newVal = v ? 'dark' : 'light'
-    colorMode.value = newVal
-    if (process.client) {
+    colorMode.preference = newVal
+    if (import.meta.client) {
       try { 
         localStorage.setItem('display_mode', newVal) 
       } catch (e) { /* ignore */ }
