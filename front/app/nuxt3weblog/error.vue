@@ -3,7 +3,7 @@
     <v-app-bar>
       <v-app-bar-title>
         <span class="headline">
-          <nuxt-link to="/" style="color:rgba(0, 0, 0, 0.87);border-bottom:none;">
+          <nuxt-link to="/" style="color:rgba(0, 0, 0, 0.87);border-bottom:none;" :prefetch="false">
             {{ pageInfo.title }}
           </nuxt-link>
         </span>
@@ -16,7 +16,7 @@
         <h1>{{ statusCode }}</h1>
         <p class="text-center erMsg">{{ message }}</p>
         <p class="text-center erLink">
-          <nuxt-link to="/" text="Back to home" />
+          <nuxt-link to="/" text="Back to home" :prefetch="false" />
         </p>
 
       </section>

@@ -125,7 +125,7 @@ useState<About>('About', ()=>{
 const colorMode = useColorMode()
 
 // sync with Vuetify theme (client only)
-if (process.client) {
+if (import.meta.client) {
   try {
     const { useTheme } = await import('vuetify')
     const vuetifyTheme = useTheme()
@@ -154,8 +154,8 @@ const isDark = computed({
   },
   set(v:boolean){
     const newVal = v ? 'dark' : 'light'
-    colorMode.value = newVal
-    if (process.client) {
+    colorMode.preference = newVal
+    if (import.meta.client) {
       try { 
         localStorage.setItem('display_mode', newVal) 
       } catch (e) { /* ignore */ }
